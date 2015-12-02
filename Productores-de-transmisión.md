@@ -5,9 +5,12 @@ En este apartado querría que quedaran reflejadas aquellas aplicaciones que sirv
 En esta sección estarán las aplicaciones con capacidades de procesamiento de imagen o mezcla de distintas fuentes limitados.
 * VLC: Cliente/servidor multiplataforma gratuito y de código abierto. Funciona en Windows, Linux, Mac, etc y permite emitir en MMSH, RSTP, RTP, UDP y hacia un servidor Icecast.
 * Flash Media Live Encoder: Cliente disponible en Windows y Mac gratuito de código cerrado. Permite emitir en RTMP.
-* Avconv/ffmpeg: Cliente multiplataforma gratuito de código abierto. Permite emitir en prácticamente todos los protocolos existentes (hls, Icecast, mmst, mmsh, rtmp, rtmp(e/s/t/te/ts), rtp, rtsp, udp, etc).
+* Avconv/ffmpeg: Cliente multiplataforma gratuito de código abierto. Permite emitir en todos los protocolos más comunes (hls, Icecast, mmst, mmsh, rtmp, rtmp(e/s/t/te/ts), rtp, rtsp, udp, etc).
+* Gstreamer: Cliente multiplataforma de código abierto. Permite emitir también en todos los protocolos más comunes y, además, reutiliza el soporte de aceleración existente en la plataforma sobre la que trabaja (OpenMAX para dispositivos como Raspberry Pi, DirectShow bajo Windows y QuickTime en Mac).
 
 # Vídeo, pantalla y composición
 En esta sección están las aplicaciones que soportan la composición de la imagen de salida a partir de una o diversas fuentes, de las cuales una de ellas es la captura de la imagen que se ve en pantalla.
 * OBS (Open Broadcaster Software): Cliente multiplataforma gratuito y de código abierto.
 * FFSplit: Cliente para Windows gratuito de código cerrado.
+* XSplit: Cliente para Windows gratuito de código cerrado.
+
