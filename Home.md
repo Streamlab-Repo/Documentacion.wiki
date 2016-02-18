@@ -1,3 +1,4 @@
+![BannerStreamlab](https://dl.dropboxusercontent.com/u/18264171/Streamlab_banner.jpg)
 # ¡Bienvenido a la Wiki de Streamlab!
 Espacio de investigación en torno a los datos y el streaming como material para nuevas narrativas digitales desde una práctica creativa con herramientas de software y hardware libre.
 
