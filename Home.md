@@ -1,5 +1,3 @@
 ![BannerStreamlab](https://dl.dropboxusercontent.com/u/18264171/Streamlab_banner.jpg)
 # ¡Bienvenido a la Wiki de Streamlab!
-Espacio de investigación en torno a los datos y el streaming como material para nuevas narrativas digitales desde una práctica creativa con herramientas de software y hardware libre.
-
-Se trata de establecer un espacio de encuentro para interesadas/os en cacharrear, programar y compartir conocimientos o iniciarse en la programación creativa y en el prototipado de bajo coste con herramientas de licencia libre y código abierto. El proyecto se divide en dos líneas de investigación en relación a la creación de nuevos discursos o relatos digitales.
+En esta Wiki iremos colgando instalaciones y tutos interesantes para la configuración de streaming. Un hecho que hemos ido observando es que cada proyecto o idea requiere de configuraciones diferentes, para ello iremos probando con configuraciones básicas, al ser posible con software libre, y después avanzaremos a procesos más complejos.
