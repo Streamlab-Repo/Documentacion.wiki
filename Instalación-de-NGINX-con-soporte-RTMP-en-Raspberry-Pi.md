@@ -10,7 +10,7 @@ El proceso de compilación puede durar horas (más aún si la tarjeta microSD no
 
 Para realizar el proceso de instalación automatizado que hemos preparado, basta con ejecutar la siguiente línea:
 
- curl "https://raw.githubusercontent.com/Streamlab-Repo/nginx-rtmp-module/Raspberry-1.1.7/raspberry/install.sh" | bash
+    curl "https://raw.githubusercontent.com/Streamlab-Repo/nginx-rtmp-module/Raspberry-1.1.7/raspberry/install.sh" | bash
 
 ¡Suerte!
 
